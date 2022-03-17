@@ -1,1 +1,1 @@
-The cargo pallet is a versatile component of _Dreamer_ , offering many different types of cargo from a servicing modual, supplies for transport, or even just fuel to extend your range.
+The cargo pallet is a versatile component of _Dreamer_ , offering many different types of cargo from a KAS Compatible servicing module, supplies for transport, or even just fuel to extend your range.
