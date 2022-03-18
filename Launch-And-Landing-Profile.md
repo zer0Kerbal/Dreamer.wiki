@@ -1,1 +1,1 @@
-(to be added)
+(NOTE: The launch phase is designed with the idea that your using the provided rocket parts)
