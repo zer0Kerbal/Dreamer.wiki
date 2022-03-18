@@ -15,3 +15,8 @@ Nose Port can be used with:
 *
 
 * 
+
+
+Other mod compatibility:
+* Rear Docking Port has a config for hullcam for a docking port view to make docking that much gooder!
+* 
