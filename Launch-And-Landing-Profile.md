@@ -1,1 +1,4 @@
 (NOTE: The launch phase is designed with the idea that your using the provided rocket parts)
+
+When launching Dreamer on its provided rocket launcher, you can generally fly it like any rocket however, be carful about the torque, given dreamer is a lifting surface it can make flight a bit more unstable during launch, personally my gravity turns and rotation adjustments are done by tapping the key over just holding it down. this will let you make sure it wont flip. generally aim to circularize at 80km (Unless rendezvousing.)
+ during reentry you want to burn retrograde to renter when you are just passing over crater lake in your orbit, and burn until your PE is around 20-30km, this should get you as close to the KSC as you accurately can get with a lifting body. (will add more later)
